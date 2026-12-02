@@ -9,6 +9,7 @@ const items: { id: Tab; label: string }[] = [
   { id: 'home', label: '首頁' },
   { id: 'chat', label: '聊天' },
   { id: 'friends', label: '好友' },
+  { id: 'command', label: '指令' },
   { id: 'me', label: '我的' },
 ]
 
@@ -53,6 +54,14 @@ function Icon({ name }: { name: Tab }) {
         <circle cx="16" cy="10" r="2.2" />
         <path d="M4.6 18.4c.5-2.3 2.3-3.6 4.4-3.6s3.9 1.3 4.4 3.6" />
         <path d="M14 15c1.5-.2 3 .4 3.8 2" />
+      </svg>
+    )
+  }
+  if (name === 'command') {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M8 8.5 12 12l-4 3.5" />
+        <path d="M13 16.5h5" />
       </svg>
     )
   }

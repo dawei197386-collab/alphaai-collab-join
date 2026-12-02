@@ -87,7 +87,7 @@ export function HomeScreen({ threads, onOpenChat, onBrowseChats }: Props) {
       </section>
 
       <p className="fine">
-        這是美拉C 第一版。好友與翻譯只在這次開啟中模擬，沒有連接伺服器，也不需要金鑰。重新整理後會回到示範對話。
+        好友、對話與翻譯只在這次開啟中模擬。指令會經由本機服務交給 Cursor 雲端 agent，金鑰不會進到瀏覽器。重新整理後會回到示範對話，畫面上的指令狀態也不會留下。
       </p>
       <footer className="legal">
         <a href="../meetar-privacy.html">私隱政策</a>

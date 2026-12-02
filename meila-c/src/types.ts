@@ -1,6 +1,17 @@
 export type Lang = 'en' | 'ja' | 'ko' | 'fr'
 
-export type Tab = 'home' | 'chat' | 'friends' | 'me'
+export type Tab = 'home' | 'chat' | 'friends' | 'command' | 'me'
+
+export type InstructionStatus = 'sent' | 'running' | 'done' | 'failed'
+
+export type InstructionTask = {
+  id: string
+  text: string
+  status: InstructionStatus
+  summary: string
+  message: string
+  agentUrl: string
+}
 
 export type Friend = {
   id: string

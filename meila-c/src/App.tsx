@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { ChatScreen } from './components/ChatScreen'
 import { FriendsScreen } from './components/FriendsScreen'
 import { HomeScreen } from './components/HomeScreen'
+import { InstructionScreen } from './components/InstructionScreen'
 import { ProfileScreen } from './components/ProfileScreen'
 import { TabBar } from './components/TabBar'
 import { seedThreads } from './data'
@@ -45,6 +46,7 @@ export default function App() {
             />
           ) : null}
           {tab === 'friends' ? <FriendsScreen onMessage={openChat} /> : null}
+          {tab === 'command' ? <InstructionScreen /> : null}
           {tab === 'me' ? <ProfileScreen /> : null}
         </main>
         <TabBar tab={tab} onChange={selectTab} />
